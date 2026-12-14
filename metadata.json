@@ -1,11 +1,11 @@
 {
-  "uuid": "mises-a-jour@letermeflorent.github.io",
+  "uuid": "mises-a-jour@dreyka-oas.github.io",
   "name": "Fedora Updates",
   "description": "Checks Fedora (dnf5) and Flatpak updates and installs them from a popup: per-category install, progress, restart hint, automatic updates at chosen hours. Fedora only (dnf5).",
   "shell-version": ["51"],
   "session-modes": ["user", "unlock-dialog"],
   "gettext-domain": "mises-a-jour",
   "settings-schema": "org.gnome.shell.extensions.fedora-updates",
-  "url": "https://github.com/LetermeFlorent/fedora-updates",
-  "version-name": "4.12"
+  "url": "https://github.com/Dreyka-Oas/fedora-updates",
+  "version-name": "4.13"
 }

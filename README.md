@@ -21,9 +21,9 @@ From extensions.gnome.org: [Fedora Updates](https://extensions.gnome.org/extensi
 From this repository:
 
 ```sh
-git clone https://github.com/LetermeFlorent/fedora-updates.git \
-  ~/.local/share/gnome-shell/extensions/mises-a-jour@letermeflorent.github.io
-gnome-extensions enable mises-a-jour@letermeflorent.github.io
+git clone https://github.com/Dreyka-Oas/fedora-updates.git \
+  ~/.local/share/gnome-shell/extensions/mises-a-jour@dreyka-oas.github.io
+gnome-extensions enable mises-a-jour@dreyka-oas.github.io
 ```
 
 On Wayland, GNOME only loads a new extension after logging out.
